@@ -41,7 +41,7 @@ export const PERSONAL_INFO = {
   location: 'Dombivli, Maharashtra, India',
   email: 'asakpal756@gmail.com',
   phone: '+91 7900198711',
-  linkedin: 'https://www.linkedin.com/in/aarti-sakpal/',
+  linkedin: 'https://www.linkedin.com/in/aarti-sakpal-3690482b3/',
   github: 'https://github.com/AARTI756',
   availability: 'Open to Opportunities',
   resumePath: '/resume/Aarti_Sakpal_Resume.pdf',
